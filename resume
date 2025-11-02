@@ -1,0 +1,314 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    {\Huge \scshape Amisha Gour} \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ +919424700755 ~ \href{amishagour6@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{amishagour6@gmail.com}} ~ 
+    \href{https://www.linkedin.com/in/nimesh-mali-0616a7264/}
+    
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Baderia Global Institute of Engineering and Management, Jabalpur  }{Aug. 2019 -- June 2023}{Bachelor of Technology in Information Technology (IT)}{Jabalpur, Madhya padesh}
+    \resumeSubHeadingListEnd
+    
+ \resumeSubHeadingListStart
+    \resumeSubheading
+      {\textbf{St Norbert Girls Higher Secondary School } }{April 2018 -- March 2019}
+      {Senior Secondary Education,HSC}{Jabalpur, Madhya padesh}
+ \resumeSubHeadingListEnd
+ \vspace{-3pt}
+ 
+
+%------RELEVANT COURSEWORK-------
+\section{Technical Skills}
+    %\resumeSubHeadingListStart
+    \resumeItemListStart
+                \resumeItem{{\textbf{Languages}}:  {C, Python, Linux, AWS, HTML/CSS, Networking.}}
+                \resumeItem{{\textbf{Visualization Tools}}:  {Canva , Power Point Presentation.}}
+                  \resumeItem{{\textbf{Developer Tools}}:  {Git, VS Code.}}
+                  \resumeItem{{\textbf{Other Skills}}:  {Data Structures and Algorithm, Operating System, Object Oriented Programming, Computer Networks.}}
+                
+            \end{itemize}
+
+    %\resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {MBG Card India Pvt Ltd}{June 2024 -- Present}
+      {Technical Support (Full-time)}{}
+      \resumeItemListStart
+        % \resumeItem{Developed the Reverse Engineering Toolkit to parse and analyze data from DJI drones}
+        % \resumeItem{Enabled reverse engineering of data structures and communication protocols to decode flight data from drones}
+        \resumeItem{Assisted in setting up user accounts, access rights, and system 
+permissions using Active Directory.
+ Delivered basic training to users on system best practices and IT security 
+awareness. 
+        }
+        \resumeItem{
+Integrated APIs such as WhatsApp Business, IndiaMart, JustDial,  Meta 
+eCommerce to automate business processes, fetch reviews, generate 
+reports, and implement dynamic responses using Google Sheets 
+automation scripting
+}
+\resumeItem{
+Installed, configured, and maintained operating systems,and business 
+software.
+}
+        
+        % \resumeItem{Reverse-engineered complex data structures and communication protocols, enabling successful decoding of flight data}
+        
+      \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {Startup, Inc}{May 2019 -- August 2019}
+    %   {Front End Developer Intern}{City, State}
+    %   \resumeItemListStart
+    %     \resumeItem{Assisted in development of the front end of a mobile application for iOS/Android using Dart and the Flutter framework.}
+    %     \resumeItem{Worked with Google Firebase to manage user inputted data across multiple platforms including web and mobile apps.}
+    %     \resumeItem{Collaborated with team members using version control systems such as Git to organize modifications and assign tasks.}
+    %     \resumeItem{Utilized Android Studio as a development environment in order to visualize the application in both iOS and Android.}
+    % \resumeItemListEnd
+    
+  \resumeSubHeadingListEnd
+
+\section{Training}
+    \resumeSubHeadingListStart
+      {\textbf{Vinsys IT Services}}  
+      {(August 2023  -- February 2024)}{}
+            \resumeItemListStart
+       \resumeItem{Enthusiastic and detail-oriented Technical 
+Support trainee with hands-on training in 
+AWS cloud services. Skilled in cloud 
+fundamentals, managing AWS resources, 
+and troubleshooting cloud-based 
+applications. Eager to apply cloud 
+knowledge and problem-solving skills to 
+support IT infrastructure and deliver 
+scalable solutions}
+             \resumeItem{Eager to apply technical and problem-solving skills to deliver scalable and efficient cloud solutions..}
+                
+                
+            \resumeItemListEnd
+        
+    \resumeSubHeadingListEnd
+    
+%-----------PROJECTS-----------
+    \vspace{-10pt}
+
+\section{Projects}
+    \vspace{-3pt}
+    \resumeSubHeadingListStart
+
+        % \resumeProjectHeading
+        %       {\textbf{Travel Booking System} \hspace{5pt} 
+        %       \href{https://github.com/nimeshmali/travel-booking-system/}{\underline{Source Code}} $|$ 
+        %       \href{https://travel-booking-system-frontend.vercel.app}{\underline{Live Application}} $|$ 
+        %       \emph{React.js, Node.js, MongoDB}}{January 2024}
+        %       \resumeItemListStart
+        %       \resumeItem{Developed a comprehensive travel booking web application using \textbf{React.js} that supports browsing, booking, and managing travel packages with responsive design.}
+        %       \resumeItem{ Leveraged \textbf{MongoDB} for efficient storage and retrieval of travel packages and booking details}
+        %       \resumeItem{Integrated jsPDF for generating downloadable booking invoices in PDF format.}
+              
+        %         \resumeItemListEnd
+
+          % \vspace{-8pt}
+           \resumeProjectHeading
+              {\textbf{Movie Ticket Booking System} \hspace{5pt} 
+              \underline{}  $|$ 
+               \emph{Created a console-based Movie Ticket Booking 
+System in Python}}{}
+              \resumeItemListStart
+              \resumeItem{Developed a console-based ticket booking 
+application using Python.
+ Implemented features for displaying available 
+movies, selecting movies, and booking tickets 
+with real-time seat availability updates.
+ Incorporated input validation to ensure user
+friendly and error-free interaction.
+ Gained hands-on experience in object-oriented 
+programming and basic data handling..}
+              
+                \resumeItemListEnd
+          \vspace{-8pt}
+        \resumeProjectHeading
+            {\textbf{\textbf{Music Dashboard (Minor Project)} } \hspace{5pt} 
+            \underline{}  $|$ 
+            \emph{HTML, CSS, JS}}{}
+            \resumeItemListStart
+            \resumeItem{Built a \textbf{Music Dashboard} using \textbf{HTML, CSS, and JavaScript} for playing and managing music tracks.}
+            \resumeItem{Added basic features like play, pause, skip, and volume control for audio playback.}
+            \resumeItem{Designed a simple, user-friendly interface with responsive layouts for easy navigation.}
+            \resumeItem{Designed a simple, user-friendly interface with responsive layouts for easy navigation.}
+          \resumeItemListEnd
+          {\textbf{\textbf{ Personal Expense Tracker} } \hspace{5pt} 
+            \underline{}  $|$ 
+            \emph{Built a Python CLI}}{}
+            \resumeItemListStart
+            \resumeItem{CLI app to add income/expense, categorize 
+them, and show monthly summaries.Concepts: 
+Dictionaries/lists, file I/O (save/load data), data 
+manipulation.}
+            
+          \resumeItemListEnd
+      \vspace{-8pt}
+         
+    \resumeSubHeadingListEnd
+\vspace{-3pt}
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Strengths}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Problem Solving Skills}{: Ability to analyze complex problems and develop innovative, practical solutions.}\\
+     \textbf{Technical Proficiency}{: Strong expertise in development, including modern frameworks, databases, and APIs.} \\
+     \textbf{Team Collaboration:}{:Effective communicator and team player, experienced in working collaboratively in group projects.} \\
+    }}
+    \item      \textbf{Adaptability: }{:Quick learner with the ability to adapt to new technologies and environments efficiently.}\\
+ \end{itemize}
+ \vspace{-3pt}
+
+
+%-----------INVOLVEMENT---------------
+% \section{Soft Skills}
+% \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      Adaptability, Communication Skills, Project Management, Problem Solving, Creativity, Critical Thinking, Teamwork, Time Management
+%     }}
+%  \end{itemize}
+%  \vspace{-3pt}
+
+
+
+
+
+\end{document}
